@@ -1,0 +1,33 @@
+# Log files
+error_log
+*.log
+
+# Backup files
+*backup*
+*.bak
+*.old
+
+# Zip/Archive files
+*.zip
+*.rar
+*.tar.gz
+
+# IDE/Editor folders
+.vscode/
+.idea/
+.cursor/
+.kiro/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files (if any sensitive data)
+.env
+
+# Uploaded files directory (optional - remove if you want to keep these)
+# assets/assets/universal/stock/files/
